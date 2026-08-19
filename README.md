@@ -1,8 +1,10 @@
+
+
 ## SIP 簡介
 
 ### 前言
 
-由於路由式 IP 網路的普及化，企業與個人都希望降低電信費用，我們何不利用 IP 網路的數據傳輸來實作語音服務呢？本篇是筆者研讀許多 VoIP 相關文件後所整理的筆記，透過 SIP 不僅可以實現通話及會議通訊功能，也同時擁有視訊會議與訊息傳輸的技術，不過你可能會想，若只局限於 PC to PC 間的通話，是否對於使用者來說方便性過於狹隘？但是對於這部份，筆者最後也整理了幾個 APP client 提供使用者作為參考，讓你的智慧型手機 (android、iOS) 也可以享有與 PC 相同的服務品質。
+由於路由式 IP 網路的普及化，企業與個人都希望降低電信費用，我們何不利用 IP 網路的數據傳輸來實作語音服務呢？本篇是筆者研讀許多 VoIP 相關文件後所整理的筆記，透過 SIP 不僅可以實現通話及會議通訊功能，也同時擁有視訊會議與訊息傳輸的技術，不過你可能會想，若只局限於 PC to PC 間的通話，是否對於使用者來說方便性過於狹隘？但是對於這部份，筆者最後也整理了幾個 APP client 提供使用者作為參考，讓你的智慧型手機 (android、iOS) 也可以享有與 PC 相同的服務品質。
 
 ### UAC 與 UAS
 
@@ -22,7 +24,7 @@ SIP 網路元件可分為使用者代理器 (User Agents - UA) 與伺服器 (Ser
 
 ### Proxy Server
 
-SIP Proxy 主要負責將 User Agent 或者其他 SIP Proxy 發送的請求代為傳遞到另一個 SIP 元件。當 User Agent 發出請求時，請求並非直接傳遞到目的地端的 User Agent ，而是經過一層層的 SIP Proxy 後才將請求訊息傳遞至目的地端。每個 SIP Prxoy 都會決定下一個路由並且對請求訊息做出適當加工處理後才傳遞。反之，目的地端回送訊息給發送端也是如此。
+SIP Proxy 主要負責將 User Agent 或者其他 SIP Proxy 發送的請求代為傳遞到另一個 SIP 元件。當 User Agent 發出請求時，請求並非直接傳遞到目的地端的 User Agent ，而是經過一層層的 SIP Proxy 後才將請求訊息傳遞至目的地端。每個 SIP Proxy 都會決定下一個路由並且對請求訊息做出適當加工處理後才傳遞。反之，目的地端回送訊息給發送端也是如此。
 
 > SIP Proxy 事實上同時扮演 SIP Client 與 SIP Server 兩個角色，當他接受其他  Client 請求時，即為 SIP Server。當他轉送 SIP 請求至其他 Server 時，即為 SIP Client。
 
@@ -304,6 +306,3 @@ exit;
 * iOS :  Zoiper (可至 App Store 下載)
 
 > 以上為筆者列舉幾項作為示範，若需要更多相關用戶端軟體可至 [open source VOIP Software](http://www.voip-info.org/wiki/view/Open+Source+VOIP+Software) 取得。
-
-
-
